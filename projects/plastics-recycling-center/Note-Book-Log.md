@@ -1,6 +1,6 @@
-Date : 11/5/2026
+Date: 11/5/2026
 
-Designer Jovani ochoa
+Designer: Jovani ochoa
 
 Today I am researching the cheapest and most efficient shredder to shred the plastic.
  Some of the shredders I found were really good and efficient but they were too expensive. 
@@ -9,7 +9,7 @@ Cheapest shredder
 but this shredder needed a hand crank but i also fond a shredders that did ent need hand crank 
 <img width="531" height="623" alt="image" src="https://github.com/user-attachments/assets/70444c69-09d6-4b61-9620-198a95ec225e" />
 
-Date :11/12/2026
+Date: 11/12/2026
 
 Designer: Jovani Ochoa
 
@@ -22,9 +22,10 @@ But there is some issues i can find a shredder that fits the key areas
 Next Steps
 the next step is to finish is to find the materials for the plastic sheet press
 And we got a tweet back from Mr O'Connell that the shredder we found was too expensive and needed to be already built.
-Date:11/19/2026
 
-Designer :Jovani Ochoa
+Date: 11/19/2026
+
+Designer: Jovani Ochoa
 
 ## Current Status
 The current status of the progress in our project is 85% done with finding the right shredder. 
@@ -40,8 +41,8 @@ The next step is to argue on which shredder we should use.
  # **Shredders** 
 
 
-Shredder V2.1 Kit — Welded Box, Stainless Steel AISI 304 Knives
-Price :€245.00 or $270.20
+# **Shredder V2.1 Kit — Welded Box, Stainless Steel AISI 304 Knives**
+### **Price :€245.00 or $270.20**
 **————————————————————————————————————————————————————————**
 
 ## **What we get:** 
@@ -73,8 +74,10 @@ Price :€245.00 or $270.20
 
 **Shipping**
 We ship from the Czech Republic to Europe and worldwide — see the Shipping rates tab. Your country is not listed? Send us a message with your exact destination and we will find the best shipping option and price and add your country to this listing.
-Manual Shredder - Hand cranked Shredder
-Price :€210.00 or $230.57
+
+# **Manual Shredder - Hand cranked Shredder**
+
+### **Price :€210.00 or $230.57**
 ## **Key features**
 ### **Manual operation**
 - Our shredder operates manually, requiring no electricity or complex machinery.
@@ -85,7 +88,7 @@ Price :€210.00 or $230.57
 ### **Easy assembly**
 - For those who enjoy the process of building, we offer KIT options that allow you to participate in the assembly process. Our comprehensive kits come with all the necessary components and step-by-step instructions for hassle-free assembly.
 ### **Powder coated**
-- Powder-coated construction.
+- Powder-coated construction. 
 ### **Compact design**
 - Compact design.
 ### **Safety stickers**
