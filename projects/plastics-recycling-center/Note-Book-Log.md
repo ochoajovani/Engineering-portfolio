@@ -108,3 +108,66 @@ We ship from the Czech Republic to Europe and worldwide — see the Shipping rat
 ### **Shipping details**
 - Worldwide door shipping.
 - No packaging and handling cost.
+
+Date: 12/1/2026
+
+Designer: Jovani Ochoa
+
+
+   # **New shredder mini V2 Handcranked shredder**
+  
+## **This is a flow chart of where to order the shredder and how you'd like to receive it, with different prices for different ways of configurations.**
+<img width="1170" height="684" alt="image" src="https://github.com/user-attachments/assets/38459f70-407a-4003-ad2e-2911ea25127c" />
+
+## Shredder Mini V2
+
+### Table of Contents
+* [Overview & Key Features](#overview--key-features)
+* [Configuration Options](#configuration-options)
+* [What's in the Box](#whats-in-the-box)
+* [Technical Specifications](#technical-specifications)
+* [About Sustainable Design Studio](#about-sustainable-design-studio)
+
+---
+
+### Overview & Key Features
+* **Purpose:** Compact, hand-cranked desktop plastic shredder for home workshops, schools, and makerspaces. Turns bottle caps, 3D print off-cuts, and rigid plastic waste into flakes for injection moulding or extrusion.
+* **Power & Drive:** No electricity needed; uses a **19mm (3/4") universal hex shaft** compatible with wrenches, ratchets, drills, or low-RPM motors.
+* **Output Rate:** Roughly **5 kg/hr**, depending on the plastic type and how the shaft is driven.
+* **Build & Upgrades (V2 vs. V1):** Laser-cut parts, tighter tolerances, a stronger/more robust frame, and single-box global shipping (no pallet needed).
+* **Assembly:** Includes a 38-step visual build guide; kits require two spanners and an Allen key set.
+* **Safety:** Optional safety hopper and table mount cover moving parts, making it suited for schools and classrooms.
+
+### Configuration Options
+* **Kit, Box only:** Shredder box with blades and shaft, unassembled (no hopper or table mount).
+* **Kit, Box plus table mount:** Shredder box, safety hopper, collection tray, and table mount, unassembled.
+* **Assembled, Box only:** Shredder box with blades and shaft, fully assembled (no hopper or table mount).
+* **Assembled, Box plus table mount:** Shredder box, safety hopper, collection tray, and table mount, fully assembled.
+* **Assembled, Box plus table mount, painted:** Fully assembled with powder-coated external parts (assembled option only).
+* **Pricing & Tools:** Prices are listed in GBP excluding VAT (UK VAT added at checkout); kits require two spanners and an Allen key set.
+
+### What's in the Box
+* **Box only configurations:** 1x Shredder Mini V2 enclosure with blades and shaft, plus 1x Build Guide and Parts List (Kit) or 1x Setup Guide (Assembled).
+* **Box plus table mount (standard & painted):** 1x Shredder Mini V2 enclosure with blades and shaft, 1x table mount with safety hopper and collection tray, plus 1x Build Guide and Parts List (Kit) or 1x Setup Guide (Assembled).
+
+### Technical Specifications
+* **Shredding area:** 9.5 x 11.5 cm
+* **Hopper opening:** 5 cm
+* **Weight (kit with table mount):** 12 kg
+* **Overall dimensions:** 38h x 37l x 16w cm
+* **Shipping box:** 36 x 24 x 12 cm
+* **Hex shaft:** 19mm (3/4") universal hex attachment
+* **Output rate:** ~5 kg/hr (varies by material and drive method)
+* **Power:** Hand-cranked, or via drill, ratchet, or motor
+* **Motor spec (if motorised):** Target ~40 RPM at shaft, up to 80 Nm torque
+* **Supported plastics:** PLA, ABS, HDPE, LDPE, PP, PETG, PS
+* **Operators required:** 1
+* **Certification:** Hand-operated tool; exempt from CE and UKCA marking requirements
+
+### About Sustainable Design Studio
+* **Background:** UK-based manufacturer of desktop plastic recycling machines and injection moulds, founded by an original designer behind the Precious Plastic V4 Brick.
+* **Reach & Shipping:** Used in 93+ countries across 6 continents; ships worldwide from the UK via UPS Carbon Neutral shipping.
+* **Orders & Support:** Accepts purchase orders and provides invoices for universities and government bodies, backed by support from the team that designs and builds the machines.
+
+### Pricing & Store Comparison Flowchart
+<img width="1170" height="684" alt="Screenshot 2026-12-03 122824" src="https://github.com/user-attachments/assets/673f858f-85a7-40f2-a543-0e47e0dc0c9c" />
