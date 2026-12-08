@@ -171,3 +171,32 @@ Designer: Jovani Ochoa
 
 ### Pricing & Store Comparison Flowchart
 <img width="1170" height="684" alt="Screenshot 2026-12-03 122824" src="https://github.com/user-attachments/assets/673f858f-85a7-40f2-a543-0e47e0dc0c9c" />
+
+Date: 12/8/2026
+
+Designer: Jovani Ochoa
+
+## Current Status
+The current status of our project is **90% done** with the shredder design and modeling phase. Today I worked on building the 3D CAD model of the **Precious Plastic Shredder V2.0 Hopper** in **Autodesk Inventor Professional 2022**.
+
+## Progress
+Today I started modeling the tapered hopper assembly using a multi-body solid workflow in Inventor 2022:
+
+* **Base & Top Profiles:** Created the bottom rectangular sketch (**120 mm x 164 mm** / **4.724 in x 6.457 in**) on the **XZ Plane** and added an offset work plane at the top (**320 mm x 320 mm** / **12.598 in x 12.598 in**) to form the funnel taper.
+* **Loft & Shell:** Used the **Loft** tool to connect the bottom and top sketches into a solid body, then used the **Shell** tool to hollow out the inside to a **3 mm** (**0.118 in**) wall thickness (matching the 3 mm steel plates in the Parts List).
+* **Mounting Brackets:** Sketched and extruded the two bottom mounting brackets (**120 mm x 30 mm x 3 mm** / **4.724 in x 1.181 in x 0.118 in**) with **15 mm** (**0.591 in**) 45° corner chamfers.
+* **Mounting Holes:** Placed two **9 mm** (**0.354 in**) through-holes spaced **188 mm** (**7.402 in**) apart center-to-center (**12 mm** / **0.472 in** from the outer edges) so the hopper can bolt onto the shredder box.
+
+## Issues / Challenges
+* **Unit Conversions:** The blueprint dimensions are all in millimeters, so I had to convert key dimensions between millimeters and inches while setting up the sketches.
+* **Inventor 2022 Interface:** Had to locate the **Work Features** panel on the **3D Model** tab to create the offset plane for the top opening of the hopper, and remember to exit active 2D sketches before accessing 3D tools.
+
+## Next Steps
+* Double-check the exact hopper height from the remaining blueprint sheets and update the offset plane if needed.
+* Insert the finished hopper part (`.ipt`) into our main shredder **Assembly (`.iam`)** file and constrain the **9 mm** mounting holes to the top of the shredder box.
+
+ **Hopper blur print** 
+<img width="437" height="677" alt="image" src="https://github.com/user-attachments/assets/aff1472c-162f-4d84-8518-dca250b18f5b" />
+
+
+
