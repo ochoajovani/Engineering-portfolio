@@ -172,7 +172,7 @@ Designer: Jovani Ochoa
 ### Pricing & Store Comparison Flowchart
 <img width="1170" height="684" alt="Screenshot 2026-12-03 122824" src="https://github.com/user-attachments/assets/673f858f-85a7-40f2-a543-0e47e0dc0c9c" />
 
-Date: 12/8/2026
+Date: 12/15/2026
 
 Designer: Jovani Ochoa
 
@@ -198,5 +198,41 @@ Today I started modeling the tapered hopper assembly using a multi-body solid wo
  **Hopper blur print** 
 <img width="437" height="677" alt="image" src="https://github.com/user-attachments/assets/aff1472c-162f-4d84-8518-dca250b18f5b" />
 
+# Engineering Journal: Plastic Recycling Shredder Project
+
+## Entry Details
+* **Date:** December 15, 2026
+* **Project:** Plastic Recycling Machine (Shredder Hopper)
+* **Software / Tools:** Autodesk Inventor, Precious Plastic V2.0 Blueprints (`Hopper Sheets` Sheet 11/11 & `Hopper Assembled` Sheet 10/11)
+* **Status:** In Progress
+
+---
+
+## Objective
+Translate the 2D sheet-metal dimensions of the shredder hopper from the **Precious Plastic V2.0** technical drawings (units in millimeters) into a 3D CAD model in **Autodesk Inventor**.
+
+---
+
+## Engineering Process & Actions Taken
+1. **Blueprint Acquisition:** Located the official Precious Plastic V2.0 engineering drawings for the Shredder Hopper (`Hopper Assembled` - Sheet 10/11 and `Hopper Sheets` - Sheet 11/11).
+2. **Dimension Analysis:** Reviewed the flat sheet-metal dimensions for the two trapezoid panel types (1 mm steel):
+   * **Side Panels (2x):** Top width = `298 mm`, bottom width = `124 mm`, panel height = `297 mm`
+   * **Front Panels (2x):** Top width = `300 mm`, bottom width = `148.5 mm`, panel height = `300 mm`
+   * **Mounting Brackets (2x):** `30 x 30 x 3 mm` angle flat, length = `120 mm` with `Ø9 mm` mounting holes
+3. **CAD Modeling (Autodesk Inventor):** Began sketching and extruding the hopper geometry in Inventor based on the available sheet measurements.
+
+---
+
+## Challenges & Problem Solving
+* **Issue:** The assembled vertical height and exact corner bend/taper angles are not explicitly labeled on the assembly view (`Sheet 10/11`), since the `297 mm` and `300 mm` heights on `Sheet 11/11` represent the slanted flat-panel lengths rather than the vertical assembled height.
+* **Team Collaboration:** Consulted with teammates to locate the missing assembled height and angle callouts, but none of us could find them directly listed on the drawings.
+* **Temporary Workaround:** To keep the CAD layout moving forward during class, I entered temporary placeholder values in Inventor—estimating the height at `16.5 mm` (half-length reference) and using a `90°` corner angle—so I could test the initial sketch constraints.
+
+---
+
+## Next Steps
+* [ ] Calculate or verify the true vertical assembled height and trapezoid corner angles from the flat sheet dimensions (`Sheet 11/11`) or check official Precious Plastic CAD reference files online.
+* [ ] Update the temporary `16.5 mm` / `90°` placeholder dimensions in Autodesk Inventor with the verified geometry.
+* [ ] Complete the 3D hopper assembly (including the 2 mounting brackets) and upload a screenshot/file commit to this repository.
 
 
