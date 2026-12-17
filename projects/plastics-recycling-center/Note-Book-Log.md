@@ -235,4 +235,37 @@ Translate the 2D sheet-metal dimensions of the shredder hopper from the **Precio
 * [ ] Update the temporary `16.5 mm` / `90°` placeholder dimensions in Autodesk Inventor with the verified geometry.
 * [ ] Complete the 3D hopper assembly (including the 2 mounting brackets) and upload a screenshot/file commit to this repository.
 
+# Plastic Shredder Comparison & Trade-Off Analysis
+
+* **Date:** 12/17/2026
+* **Designer:** Jovani Ochoa
+* **Notebook Reference:** Pages 80, 81, 82, 86, and 87
+
+To determine the best plastic shredder for our build, we compared the four options researched by Noah Pearson against our core constraints: **under $400**, **small/compact size**, and **easy to build**.
+
+---
+
+## Comparison Matrix
+
+| Feature | Page 80: Shredder V2.1 | Page 81: Mini Shredder V2 | Page 82: Manual Hand-Cranked | Page 86: Shredder V2.1 Kit Rev 3 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Operation Type** | Other (220V–240V) | Manual | Manual | Motor-powered |
+| **Weight** | 15 kg | 12 kg | 25 kg | 14 kg |
+| **Placement** | Tabletop | Tabletop | Tabletop (40x20x20 cm) | Tabletop |
+| **Open-Source Blueprints?** | Yes | No | Yes | Yes |
+| **Collection Method** | Other | Built-in flake bucket/bin | None | Drawer |
+| **Spare Parts** | Provided by seller | Provided by seller | Other | Provided by seller |
+| **Output / Flake Size** | 0–7 mm flakes | 0–10 mm flakes (5 kg/h) | 1 kg/h | Not listed |
+
+---
+
+## Key Trade-Offs & Selection Rationale (Page 86)
+
+### Why Page 86 Stands Out
+The **Shredder V2.1 Kit Rev 3 (Page 86)** is motor-powered, lightweight (14 kg), includes open-source blueprints, has a built-in collection drawer, and offers spare parts directly from the seller.
+
+### Trade-Offs vs. Other Options
+* **Manual Effort & Speed:** Pages 81 & 82 are manual hand-cranked models, which require physical labor and have lower output (1–5 kg/h), whereas Page 86 is motor-powered.
+* **Customizability:** Page 81 does not include open-source blueprints, making it harder to modify or build ourselves.
+* **Power Compatibility:** Page 80 requires 220V–240V power (European standard voltage), which would need a voltage converter to run on standard 120V US outlets.
 
